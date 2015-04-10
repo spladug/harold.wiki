@@ -10,5 +10,6 @@ Harold has a few commands that can be used in chat.  To access them, you must st
 * `acquire`: request the deploy conch.
 * `release`: release the conch.
 * `jump`: jump the queue and take the conch immediately.
+* `kick <user>`: forcibly remove the specified user from the queue. 
 * `hold`: put a hold on deploys.
 * `unhold`: release the hold on deploys.
