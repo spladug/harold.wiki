@@ -6,4 +6,9 @@ Harold has a few commands that can be used in chat.  To access them, you must st
 
 ## deploys
 
-* `status`: get detailed information on the current status of deploys
+* `status`: get detailed information on the current status of deploys.
+* `acquire`: request the deploy conch.
+* `release`: release the conch.
+* `jump`: jump the queue and take the conch immediately.
+* `hold`: put a hold on deploys.
+* `unhold`: release the hold on deploys.
