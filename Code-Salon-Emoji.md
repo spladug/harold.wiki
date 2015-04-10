@@ -27,4 +27,3 @@ Harold implements the entirely made up Code Salon Review Method™.  This consis
 * ![no bell](https://a248.e.akamai.net/assets.github.com/images/icons/emoji/no_bell.png?v5) :no_bell:
 
   by a reviewer: "This is just a comment and requires no action."
-***
