@@ -14,8 +14,10 @@ Harold has a few commands that can be used in chat.  To access them, you must st
 * `notready`: when you have the conch but aren't ready, drop back one place in the queue.
 * `jump`: jump the queue and take the conch immediately. (don't be a jerk)
 * `kick <user>`: forcibly remove the specified user from the queue.  (don't be a jerk)
+* `enqueue <user> [<user>...]`: add users to the queue (don't be a jerk)
 * `hold`: put a hold on deploys. (for ops use during site emergencies)
 * `unhold`: release the hold on deploys.
+* `refresh`: force an update of the channel topic.
 
 ## salons
 
