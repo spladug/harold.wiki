@@ -1,4 +1,4 @@
-Harold has a few commands that can be used in chat.  To access them, you must start out with Harold's nickname e.g. for harold running with the nickname "herald": `herald: status`.
+Harold has a few commands that can be used in chat.  To access them, you must start out with Harold's nickname e.g. for harold running with the nickname "harold": `harold: status`.
 
 ## general
 
@@ -14,3 +14,10 @@ Harold has a few commands that can be used in chat.  To access them, you must st
 * `kick <user>`: forcibly remove the specified user from the queue.  (don't be a jerk)
 * `hold`: put a hold on deploys. (for ops use during site emergencies)
 * `unhold`: release the hold on deploys.
+
+## salons
+
+* `repository`: this allows management of which repositories are announced in which salon. for all of them, use the full repository name e.g. `reddit/rollingpin`. it has several subcommands:
+    * `repository list`: list all repositories routed to this salon.
+    * `repository add <repository-name>`: route the given repository to the current salon.
+    * `repository remove <repository-name>`: unroute the repository and discard future announcements.
