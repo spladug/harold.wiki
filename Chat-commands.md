@@ -26,3 +26,5 @@ Harold has a few commands that can be used in chat.  To access them, you must st
     * `repository list`: list all repositories routed to this salon.
     * `repository add <repository-name>`: route the given repository to the current salon.
     * `repository remove <repository-name>`: unroute the repository and discard future announcements.
+* `salonify :emoji_name:` turn this channel into a salon with the specified lock emoji
+* `desalonify` stop saloning in this channel
