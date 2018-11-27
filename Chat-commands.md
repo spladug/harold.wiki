@@ -3,7 +3,7 @@ Harold has a few commands that can be used in chat.  To access them, you must st
 ## general
 
 * `help`: give a link to this wiki
-* `claim_github_username`: ask harold to map a github username to your chat name
+* `claim_github_username <github_username>`: ask harold to map a github username to your chat name
 * `disclaim_github_username`: forget a github<->chat name mapping
 
 ## deploys
