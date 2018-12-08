@@ -23,6 +23,7 @@ Harold has a few commands that can be used in chat.  To access them, you must st
 ## salons
 
 * `repository`: this allows management of which repositories are announced in which salon. for all of them, use the full repository name e.g. `reddit/rollingpin`. it has several subcommands:
+    * `repository where <repository-name>`: find out in which salon a repository is managed.
     * `repository list`: list all repositories routed to this salon.
     * `repository add <repository-name>`: route the given repository to the current salon.
     * `repository remove <repository-name>`: unroute the repository and discard future announcements.
