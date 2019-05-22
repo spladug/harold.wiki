@@ -15,7 +15,8 @@ Harold has a few commands that can be used in chat.  To access them, you must st
 * `jump`: jump the queue and take the conch immediately. (don't be a jerk)
 * `kick <user>`: forcibly remove the specified user from the queue.  (don't be a jerk)
 * `enqueue <user> [<user>...]`: add users to the queue (don't be a jerk)
-* `hold`: put a hold on deploys. (for ops use during site emergencies)
+* `hold`: put a hold on deploys in this salon. (for ops use during site emergencies)
+* `hold_all`: put a hold on deploys across all salons. (for ops use during site emergencies)
 * `unhold`: release the hold on deploys.
 * `refresh`: force an update of the channel topic.
 * `forget <id of deploy get from salon>`: if a deploy was interrupted, allow new deploy to begin.
