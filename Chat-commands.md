@@ -30,3 +30,6 @@ Harold has a few commands that can be used in chat.  To access them, you must st
     * `repository remove <repository-name>`: unroute the repository and discard future announcements.
 * `salonify :emoji_name:` turn this channel into a salon with the specified lock emoji
 * `desalonify` stop saloning in this channel
+* `set_deploy_hours`: Set the deploy hours of the current salon.
+    * e.g. `set_deploy_hours 0900 1700 America/Los_Angeles`
+* `get_deploy_hours`: Print the deploy hours of the current salon.
