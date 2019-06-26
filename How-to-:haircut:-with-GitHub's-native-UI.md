@@ -10,4 +10,5 @@ The general flow looks like this:
 
 At this point, you would have :haircut:'d before and all reviewers would get a ping.
 
-Instead, go back to the reviewers menu in GitHub's UI and select the reviewers you want to re-ping. Harold should recognize this as a request for further review and send the right Slack notification.
+Instead, go back to the reviewers menu in GitHub's UI and click the little re-review button.
+
