@@ -8,26 +8,30 @@
 
 Harold implements the entirely made up Code Salon Review Method™.  This consists of a few [emoji](http://www.emoji-cheat-sheet.com/) that are used to indicate states of the review process.  Those emoji are, in roughly the order they'd be seen in review:
 
-* ![nail care](https://a248.e.akamai.net/assets.github.com/images/icons/emoji/nail_care.png?v5) :nail_care:
+* :nail_care: (`:nail_care:`)
 
   by a reviewer: "I've finished my review pass and am awaiting your responses."
 
-* ![haircut](https://a248.e.akamai.net/assets.github.com/images/icons/emoji/haircut.png?v5) :haircut:
+* :haircut: (`:haircut:`)
 
   by the author: "I've responded or made appropriate changes and am ready for further review."
 
-* ![fish](https://a248.e.akamai.net/assets.github.com/images/icons/emoji/fish.png?v5) :fish:
+  (this doesn't accept usernames like :eyeglasses:, it just pings everyone who has reviewed so far. use the github UI if you want to be more granular)
+
+* :fish:
 
   by a reviewer: "I think this pull request is ready for merging."
 
-* ![eyeglasses](https://a248.e.akamai.net/assets.github.com/images/icons/emoji/eyeglasses.png?v5) :eyeglasses:
+* :eyeglasses: (`:eyeglasses:`)
 
   followed by a list of @github-username mentions: "[mentioned users] please review this pull request"
 
-* ![running](https://a248.e.akamai.net/assets.github.com/images/icons/emoji/running.png?v5) :running:
+  (this is for initial review requests, not pinging people to come back like :haircut_man:)
+
+* :running: (`:running:`)
 
   by a reviewer: "I don't have time to review this at the moment, please find someone else."
 
-* ![no bell](https://a248.e.akamai.net/assets.github.com/images/icons/emoji/no_bell.png?v5) :no_bell:
+* :no_bell: (`:no_bell:`)
 
   by a reviewer: "This is just a comment and requires no action."
