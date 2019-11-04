@@ -16,9 +16,9 @@ Harold implements the entirely made up Code Salon Review Method™.  This consis
 
   by the author: "I've responded or made appropriate changes and am ready for further review."
 
-  (this doesn't accept usernames like :eyeglasses:, it just pings everyone who has reviewed so far. use the github UI if you want to be more granular)
+  (this doesn't accept usernames like :eyeglasses:, it just pings everyone who has reviewed so far. use [the GitHub UI](https://github.com/spladug/harold/wiki/How-to-:haircut:-with-GitHub's-native-UI) if you want to be more granular)
 
-* :fish:
+* :fish: (`:fish:`)
 
   by a reviewer: "I think this pull request is ready for merging."
 
