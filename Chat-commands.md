@@ -20,6 +20,7 @@ Harold has a few commands that can be used in chat.  To access them, you must st
 * `unhold`: release the hold on deploys.
 * `refresh`: force an update of the channel topic.
 * `forget <id of deploy get from salon>`: if a deploy was interrupted, allow new deploy to begin.
+* `announce <message>`: broadcast a message to every deploy channel. (don't be a jerk)
 
 ## salons
 
