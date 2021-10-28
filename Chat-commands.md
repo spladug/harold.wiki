@@ -3,8 +3,7 @@ Harold has a few commands that can be used in chat.  To access them, you must st
 ## general
 
 * `help`: give a link to this wiki
-* `claim_github_username <github_username>`: ask harold to map a github username to your chat name
-* `disclaim_github_username`: forget a github<->chat name mapping
+
 
 ## deploys
 
@@ -24,13 +23,18 @@ Harold has a few commands that can be used in chat.  To access them, you must st
 
 ## salons
 
-* `repository`: this allows management of which repositories are announced in which salon. for all of them, use the full repository name e.g. `reddit/rollingpin`. it has several subcommands:
-    * `repository where <repository-name>`: find out in which salon a repository is managed.
-    * `repository list`: list all repositories routed to this salon.
-    * `repository add <repository-name>`: route the given repository to the current salon.
-    * `repository remove <repository-name>`: unroute the repository and discard future announcements.
 * `salonify :emoji_name:` turn this channel into a salon with the specified lock emoji
 * `desalonify` stop saloning in this channel
 * `set_deploy_hours`: Set the deploy hours of the current salon.
     * e.g. `set_deploy_hours 0900 1700 America/Los_Angeles`
 * `get_deploy_hours`: Print the deploy hours of the current salon.
+
+## moved to harold2
+
+* `claim_github_username <github_username>` -> go to your settings page
+* `disclaim_github_username` -> go to your settings page
+* `repository`: this allows management of which repositories are announced in which salon. for all of them, use the full repository name e.g. `reddit/rollingpin`. it has several subcommands:
+    * `repository where <repository-name>`: search for the repository in harold2 and the channel will show at the top of the page
+    * `repository list`: search for this channel in harold2 and you can see all of the associated repos.
+    * `repository add <repository-name>`: search for the repository in harold2 and go to its settings tab.
+    * `repository remove <repository-name>`: search for the repository in harold2 and go to its settings tab.
